@@ -7,3 +7,6 @@
 [submodule "2_Vision"]
 	path = 2_Vision
 	url = git@github.com:STC71/42_2_Vision.git
+[submodule "3_Sequences"]
+	path = 3_Sequences
+	url = git@github.com:STC71/42_3_Sequences.git
