@@ -10,3 +10,6 @@
 [submodule "3_Sequences"]
 	path = 3_Sequences
 	url = git@github.com:STC71/42_3_Sequences.git
+[submodule "4_Ship_it"]
+	path = 4_Ship_it
+	url = git@github.com:STC71/42_4_Ship_it.git
