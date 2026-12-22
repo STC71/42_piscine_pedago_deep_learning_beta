@@ -1,3 +1,6 @@
 [submodule "0_Tensors"]
 	path = 0_Tensors
 	url = git@github.com:STC71/42_0_Tensors.git
+[submodule "1_Networks"]
+	path = 1_Networks
+	url = git@github.com:STC71/42_1_Networks.git
