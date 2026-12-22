@@ -4,3 +4,6 @@
 [submodule "1_Networks"]
 	path = 1_Networks
 	url = git@github.com:STC71/42_1_Networks.git
+[submodule "2_Vision"]
+	path = 2_Vision
+	url = git@github.com:STC71/42_2_Vision.git
